@@ -1,0 +1,2 @@
+Projeto 2
+I-Não conseguimos reverte-la para texto claro.Pq enable secret usa uma hasd MD5,e hashes não são reversíveis,apenas vulneráveis a ataques de força bruta.
